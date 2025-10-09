@@ -82,8 +82,8 @@ public class PhoneService {
                 System.out.println("Success");
                 break;
             }
-            System.out.println("There is no phone with this ID");
         }
+        System.out.println("There is no phone with this ID");
     }
 
     public static void displayAllPhone() {
